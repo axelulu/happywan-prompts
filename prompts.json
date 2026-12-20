@@ -1,0 +1,92 @@
+{
+  "model": "HappyWan",
+  "source": "https://hapywan.org/happywan-prompts",
+  "updated": "2026-12-20",
+  "license": "CC-BY-4.0",
+  "groups": [
+    {
+      "title": "Multi-shot takes (15–30 seconds)",
+      "items": [
+        {
+          "title": "Diner at 2 a.m.",
+          "prompt": "Shot 1 (0–5 s): rain on a diner window at night, neon outside. Shot 2 (5–10 s): a woman in a yellow raincoat sits at the counter and says “I quit today.” Shot 3 (10–15 s): her friend laughs and says “Finally.” Shot 4 (15–20 s): close-up of two coffee cups clinking. Warm light, rain and a soft jukebox."
+        },
+        {
+          "title": "Lighthouse storm",
+          "prompt": "Shot 1 (0–5 s): wide shot of storm waves hitting the rocks below a lighthouse. Shot 2 (5–10 s): the camera pushes toward the lit window. Shot 3 (10–15 s): inside, a keeper writes in a logbook by lamplight. Thunder, wind, a scratching pen."
+        },
+        {
+          "title": "Kitchen short film",
+          "prompt": "Shot 1 (0–6 s): a grandmother kneads dough, flour in the air. Shot 2 (6–12 s): a child says “Can I help?” and she laughs. Shot 3 (12–18 s): both press cookie cutters. Shot 4 (18–24 s): the oven door opens to golden cookies. Shot 5 (24–30 s): they eat one at the window. Soft piano, warm light."
+        },
+        {
+          "title": "Night market chase",
+          "prompt": "Shot 1 (0–5 s): a teenager grabs a dumpling and runs through a crowded night market. Shot 2 (5–10 s): the vendor shouts “Hey, you forgot to pay!” Shot 3 (10–15 s): tracking shot weaving past lanterns and steam. Shot 4 (15–20 s): he stops, turns back and pays, both laugh. Sizzling grills, scooter horns."
+        }
+      ]
+    },
+    {
+      "title": "Dialogue and audio cues",
+      "items": [
+        {
+          "title": "Weather report",
+          "prompt": "A TV weather presenter in a blue suit points at a storm map and says in English “Bring an umbrella tomorrow.” Studio lighting, medium shot, a soft music bed."
+        },
+        {
+          "title": "Bilingual greeting",
+          "prompt": "A hotel receptionist smiles at the camera and says in Spanish “Bienvenidos”, then in English “Welcome, your room is ready.” Lobby ambience, a bell rings once, medium close-up."
+        },
+        {
+          "title": "Street violinist",
+          "prompt": "A street musician plays violin in light rain at night, neon reflections on wet stone. Only the violin, footsteps and rain are audible, no other music. Slow dolly-in."
+        },
+        {
+          "title": "Quiet snow",
+          "prompt": "Two sled dogs pant as they pull a sled across fresh snow at dawn. Only the crunch of snow, the panting and the wind, no music. Low tracking shot."
+        }
+      ]
+    },
+    {
+      "title": "Image to video (one starting frame)",
+      "items": [
+        {
+          "title": "Portrait comes alive",
+          "prompt": "Starting from the uploaded portrait: she blinks, turns her head toward the window and smiles, a breeze moves her hair, slow push-in, quiet room tone."
+        },
+        {
+          "title": "Product turntable",
+          "prompt": "Starting from the uploaded product photo: the camera orbits slowly around it, a soft rim light sweeps across, a subtle electronic hum."
+        },
+        {
+          "title": "Landscape timelapse",
+          "prompt": "Starting from the uploaded landscape photo: clouds race across the sky, light shifts from noon to golden hour, grass moves in the wind, distant birds."
+        },
+        {
+          "title": "Sketch to scene",
+          "prompt": "Starting from the uploaded pencil sketch of a street: color fills in, people start walking, a tram passes, city sounds rise, slow pull-back."
+        }
+      ]
+    },
+    {
+      "title": "Ads, explainers and vertical",
+      "items": [
+        {
+          "title": "Water bottle ad",
+          "prompt": "Shot 1 (0–5 s): ice cubes drop into a matte black bottle in slow motion. Shot 2 (5–10 s): a hiker drinks from it on a summit. Shot 3 (10–15 s): the founder says “It keeps ice for two days.” Upbeat acoustic music."
+        },
+        {
+          "title": "How a bike gear works",
+          "prompt": "A close-up explainer of a bicycle gear shifting: the chain moves to a larger cog, labelled only with arrows, a calm narrator says “Bigger cog, easier climb.” Clean white studio, slow orbit."
+        },
+        {
+          "title": "Matcha pour (9:16)",
+          "prompt": "Vertical close-up of hands whisking matcha and pouring it over ice, soft morning light, the whisk and the ice audible."
+        },
+        {
+          "title": "Dog catch (9:16)",
+          "prompt": "Vertical slow-motion shot of a golden retriever leaping to catch a ball on a beach, waves and a happy bark."
+        }
+      ]
+    }
+  ]
+}
